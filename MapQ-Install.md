@@ -17,8 +17,8 @@ Mode 2, with script:
 * On Windows, install to your home folder rather than to "Program Files". In the latter, the OS may not allow further modifications at a user level, i.e. adding this plugin.
 2. <a href="https://github.com/gregdp/mapq/tree/master/download">Download</a> latest version of MapQ.
 3. In a terminal, navigate to where the file was downloaded, then execute the following commands (replacing #_# with latest version number):
-* unzip mapq_chimera_#_#.zip 
-* cd mapq_chimera_#_#
+* unzip mapq_#_#.zip 
+* cd mapq_#_#
 * python install.py [path to Chimera]
 
 e.g.:
